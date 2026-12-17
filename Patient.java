@@ -53,6 +53,14 @@ public class Patient {
         return this.weight;
     }
 
+    public String getBloodGroup() {
+        return this.bloodGroup;
+    }
+
+    public String getPhoneNumber() {
+        return this.phoneNumber;
+    }
+
     public int getAge(int currentYear) {
         // TODO: Validate that currentYear is NOT less than publicationYear.
         // If valid, calculate and return the age.
@@ -68,7 +76,9 @@ public class Patient {
         return "Patient Name: " + name + "\n" +
                 "Patient Age: " + getAge(currentYear) + "\n" +
                 "Patient Height (cm): " + height + "\n" +
-                "Patient Weight (kg): " + weight + "\n";
+                "Patient Weight (kg): " + weight + "\n" +
+                "Patient Blood Group: " + bloodGroup + "\n" +
+                "Patient Phone Number: " + phoneNumber + "\n";
     }
 
     // Add method getBMI, BMI is calculated using the formula:
